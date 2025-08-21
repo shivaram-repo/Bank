@@ -1,6 +1,8 @@
 Bank Management System
 This is a simple, desktop-based bank management system developed using Java Swing (JFrames) for the front-end and MySQL for the back-end database. The application is designed to simulate basic banking operations, providing a foundational understanding of how to manage user accounts and transactions.
+
 (NOTE: I don't own this code, i followed a tutorial of a youtuber and coded this)
+
 Features:
 
 User Authentication: Secure sign-up and sign-in functionality for new and existing users.
