@@ -34,7 +34,7 @@ Clone the Repository:
 
 Bash
 
-git clone: (https://github.com/shivaram-code/Bank.git)
+git clone: (https://github.com/shivaram-repo/Bank.git)
 Set up the Database:
 
 Create a MySQL database named bank_management_system.
